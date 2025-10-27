@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Landwise India – Verify land records, check scam alerts, and explore legal guidance across all Indian states.">
+  <meta name="keywords" content="land, property, records, india, scams, legal, bhulekh, bhoomi">
+  <meta name="author" content="Manorama Rout">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+  <title>Landwise India • Land Records & Alerts</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QY6V6T4CEE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QY6V6T4CEE');
+  </script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="search.html">Land Search</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="legal.html">Legal Info</a>
+    <a href="blog.html">Blog</a>
+    <a href="report.html">Report Scam</a>
+    <button id="theme-toggle" class="theme-toggle" title="Toggle light/dark">🌞 / 🌙</button>
+  </nav>
+
+  <!-- Hero Section with Large Banner Image and Main Heading -->
+  <header>
+    <img 
+      src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+      alt="India fields and sky banner"
+      class="hero-image"
+      style="width: 100%; max-width: 820px; height: 230px; object-fit: cover; display: block; margin: 0 auto 28px auto; border-radius: 22px; box-shadow: 0 6px 24px -6px #9655ffc8;"
+      loading="lazy"
+    >
+    <h1>India's Land Registry Platform 🎯</h1>
+    <p class="tagline">Prevent Land Scams, Protect Your Property 🚩</p>
+  </header>
+
+  <!-- About the Project Section -->
+  <section class="fade-in" id="about">
+    <h2>About Landwise India</h2>
+    <p>
+      Landwise India is a community-driven effort started by young tech enthusiasts to help every Indian prevent land-related scams. From smart search to dispute alerts, our mission is transparency, safety, and empowering buyers with verified information.
+    </p>
+  </section>
+
+  <!-- About the Creator -->
+  <section class="fade-in" id="about-creator">
+    <h2>About the Creator</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <img src="your-photo.jpg" class="team-photo" alt="Manorama Rout" loading="lazy">
+        <h4>MANORAMA ROUT</h4>
+        <p>
+          Hi! I’m passionate about building tech to help protect people and communities.<br><br>
+          "Landwise India" is my project for land transparency and scam prevention, created out of real concern and a drive to make a difference!<br><br>
+          I have myself been a victim of a land scam in Devanahalli, Bangalore. Not just me but several other families have been tied up in this mess where the same land has been sold to 2 or more groups & each potential customer is given documents which look <strong>100% real</strong>!!<br><br>
+          Still struggling to get our money back or the land back, tangled in court dates... This platform helps people RECHECK if the land they are about to invest in is worth it, and avoid the pain we faced.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fade-in">
+    <h2>Explore Land Records by State</h2>
+    <div id="mymap" style="width:100%; height:360px; border-radius:18px; box-shadow:0 2px 20px -8px #13e2fc30; margin-bottom:14px;"></div>
+  </section>
+
+  <section class="fade-in" id="impact-stats">
+    <h2>Landwise Impact</h2>
+    <div class="stats-grid">
+      <div class="stat-card"><span>🗺️</span><h3 id="state-count">29+</h3><p>States Covered</p></div>
+      <div class="stat-card"><span>👤</span><h3 id="users-count">2500+</h3><p>Users Helped</p></div>
+      <div class="stat-card"><span>🛡️</span><h3 id="scam-prevention">320+</h3><p>Scams Prevented</p></div>
+      <div class="stat-card"><span>📑</span><h3 id="info-count">10000+</h3><p>Records Verified</p></div>
+    </div>
+  </section>
+
+  <main>
+    <section>
+      <h2>Why This Platform?</h2>
+      <p>
+        Land scams—where the same plot is sold to multiple buyers—are a major problem for the middle class. This platform aims to make land ownership and transaction details transparent and easy to verify, reducing fraud and protecting citizens.
+      </p>
+    </section>
+    <section class="fade-in">
+      <h2>Features</h2>
+      <ul>
+        <li>🔎 Land Search with verified owner and plot details</li>
+        <li>⚠️ Dispute & Scam Alert notifications</li>
+        <li>📚 Legal Information & awareness blog</li>
+        <li>📝 Report Scam or Feedback option</li>
+      </ul>
+    </section>
+    <section class="fade-in">
+      <h2>How It Works</h2>
+      <p>
+        Search for any land plot, check its legal status, and receive alerts if there are disputes or fraudulent sales. Stay aware and informed to avoid scams!
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <strong>Landwise India</strong>
+        <span style="display:block; font-size:0.95em; opacity:0.8;">Empowering Trust in Land Deals</span>
+      </div>
+      <div class="footer-contact">
+        <div><span class="footer-label">📧 Email : </span> <a href="mailto:manoramarout1905@gmail.com">manoramarout1905@gmail.com</a></div>
+        <div><span class="footer-label">☏ Phone : </span> <a href="tel:+918147621476">+91 81476 21476</a></div>
+        <div><span class="footer-label">🅾 Insta : </span> <a href="https://instagram.com/manorama.19" target="_blank">manorama.19</a></div>
+        <div><span class="footer-label">📍 Location : </span> Bengaluru, India</div>
+      </div>
+    </div>
+    <div class="footer-copy">
+      © 2025 Landwise India | Built by Manorama Rout
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <div class="custom-cursor"></div>
+</body>
+</html>
